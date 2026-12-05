@@ -65,7 +65,7 @@ html{scroll-behavior: smooth;}
     margin-right: 0 !important;
     left: auto !important;
     right: auto !important;
-    top: auto !important;
+    top: autoz !important;
     float: none !important;
   }
 
@@ -98,6 +98,113 @@ html{scroll-behavior: smooth;}
     width: 100% !important;
   }
 }
+
+/* Mobile view (768px ya usse chhoti screen): photo chhoti aur nav links clean */
+@media (max-width: 768px) {
+  .a {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 8px !important;
+    height: auto !important;
+    padding: 10px 12px !important;
+  }
+
+  .b {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 6px !important;
+    width: 100% !important;
+  }
+
+  .b a {
+    display: inline-block !important;
+    white-space: nowrap !important;
+    font-size: 12px !important;
+    padding: 5px 8px !important;
+    margin: 0 !important;
+  }
+
+  .picd .pic,
+  .pic {
+    width: 130px !important;
+    max-width: 130px !important;
+    height: 130px !important;
+    object-fit: cover !important;
+    border-radius: 50% !important;
+    margin: 10px 0 !important;
+  }
+}
+
+/* Desktop view (769px se badi screen): University image text ke upar nahi chadhegi */
+@media (min-width: 769px) {
+  .e {
+    clear: both !important;
+    position: relative !important;
+    z-index: 1 !important;
+  }
+
+  .e img {
+    position: static !important;
+    float: none !important;
+    display: block !important;
+    max-width: 100% !important;
+    height: auto !important;
+    margin: 16px 0 !important;
+    left: auto !important;
+    right: auto !important;
+    top: auto !important;
+    z-index: 1 !important;
+  }
+}
+.picd {
+    position: static !important;
+    float: none !important;
+    display: block !important;
+    width: auto !important;
+    height: auto !important;
+    margin: 12px 0 !important;
+    clear: both !important;
+  }
+
+  .picd .pic,
+  .pic {
+    position: static !important;
+    float: none !important;
+    display: block !important;
+    width: 130px !important;
+    max-width: 130px !important;
+    height: 130px !important;
+    object-fit: cover !important;
+    border-radius: 50% !important;
+    margin: 0 !important;
+    top: auto !important;
+    left: auto !important;
+    z-index: 1 !important;
+  }.picd {
+    position: static !important;
+    float: none !important;
+    display: block !important;
+    width: auto !important;
+    height: auto !important;
+    margin: 12px 0 !important;
+    clear: both !important;
+  }
+
+  nav, .a {
+    position: relative !important;
+    top: 0 !important;
+  }
+
+  .c {
+    margin-top: 20px !important;
+    padding-top: 15px !important;
+  }
+
+  .picd {
+    margin-top: 15px !important;
+    margin-bottom: 12px !important;
+  }
     </style>
 </head>
 <body>
