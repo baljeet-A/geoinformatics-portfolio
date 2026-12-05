@@ -80,7 +80,71 @@
 .social-links img:hover {
     transform: scale(1.3);
 }
+/* Sirf Mobile Screens ke liye (Laptop view bilkul same rahega) */
+@media (max-width: 768px) {
+  body {
+    overflow-x: hidden;
+  }
 
+  /* Navbar links mobile par wrap hon */
+  .a {
+    flex-wrap: wrap;
+    height: auto !important;
+    padding: 10px !important;
+  }
+
+  .b {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  /* Contact section aur cards ek ke neeche ek stack hon */
+  .dm,
+  .contact-container,
+  .card {
+    position: static !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    left: auto !important;
+    right: auto !important;
+    top: auto !important;
+    float: none !important;
+  }
+
+  .contact-container {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 16px !important;
+  }
+
+  /* Social icons (LinkedIn, GitHub, Instagram) mobile par fit hon */
+  .social-links {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    align-items: center !important;
+    gap: 12px !important;
+  }
+
+  .social-links img {
+    position: static !important;
+    max-width: 40px !important;
+    width: auto !important;
+    height: auto !important;
+    margin: 0 !important;
+  }
+
+  /* Form inputs aur textarea screen ke andar fit rahein */
+  .card input,
+  .card textarea,
+  .card button {
+    width: 100% !important;
+    max-width: 100% !important;
+    box-sizing: border-box !important;
+  }
+}
     </style>
 
 </head>

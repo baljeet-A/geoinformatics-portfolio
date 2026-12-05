@@ -69,7 +69,64 @@
                 grid-template-columns: 1fr;
             }
         }
+/* Sirf Mobile Screens ke liye (Laptop view bilkul same rahega) */
+@media (max-width: 768px) {
+  body {
+    overflow-x: hidden;
+  }
 
+  /* Navbar links mobile par wrap hon */
+  .a {
+    flex-wrap: wrap;
+    height: auto !important;
+    padding: 10px !important;
+  }
+
+  .b {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  /* Projects section, container aur cards ek ke neeche ek stack hon */
+  .jk,
+  .project-container,
+  .project-card {
+    position: static !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    left: auto !important;
+    right: auto !important;
+    top: auto !important;
+    float: none !important;
+  }
+
+  .project-container {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 16px !important;
+  }
+
+  /* Project images (gnss3.jpg aur final_output.jpg) screen ke andar fit hon */
+  .project-card img {
+    position: static !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    height: auto !important;
+    margin: 0 0 10px 0 !important;
+    left: auto !important;
+    top: auto !important;
+  }
+
+  /* Lambi text lines break hon taaki side se cut na hon */
+  .project-card h2,
+  .project-card p {
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+  }
+}
     </style>
 </head>
 
@@ -110,10 +167,10 @@
         <div class="project-card">
             <img src="images/final_output.jpg" alt="Remote Sensing Project">
 
-            <h2> Dizitization Project</h2>
+            <h2> Digitization Project</h2>
 
             <p>
-                This project focuses on toposheet Dizitization.<br>
+                This project focuses on toposheet Digitization.<br>
                 shapefile generation and Map layout <br>
                 To understand geographical features of an area.
             </p>

@@ -68,7 +68,69 @@
                 grid-template-columns: 1fr;
             }
         }
+/* Sirf Mobile Screens ke liye (Laptop view bilkul same rahega) */
+@media (max-width: 768px) {
+  body {
+    overflow-x: hidden;
+  }
 
+  /* Navbar links mobile par wrap hon */
+  .a {
+    flex-wrap: wrap;
+    height: auto !important;
+    padding: 10px !important;
+  }
+
+  .b {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  /* Container, cards aur about-content ek ke neeche ek stack hon */
+  .container,
+  .card,
+  .about-content {
+    position: static !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    left: auto !important;
+    right: auto !important;
+    top: auto !important;
+    float: none !important;
+  }
+
+  .container {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 16px !important;
+  }
+
+  .about-content {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 12px !important;
+  }
+
+  /* About section ki image screen ke andar fit ho */
+  .about-content img,
+  .card img {
+    position: static !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    height: auto !important;
+    margin: 8px 0 !important;
+    left: auto !important;
+    top: auto !important;
+  }
+
+  /* List items clean alignment mein rahein */
+  .card ul {
+    padding-left: 20px !important;
+  }
+}
     </style>
 
 </head>
@@ -80,7 +142,7 @@
         <a href="index.html" >HOME</a>
         <a href="about.html" >ABOUT</a>
         <a href="skills.html" >SKILLS</a>
-        <a href="projects.htnl" >PROJECTS</a>
+        <a href="projects.html" >PROJECTS</a>
         <a href="contact.html" >CONTACT</a>
     </div>
   </div>

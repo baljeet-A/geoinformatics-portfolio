@@ -37,7 +37,67 @@ html{scroll-behavior: smooth;}
   border-radius: 20px;
   display: block;
 }
+/* Sirf Mobile Screens ke liye (Laptop par koi asar nahi hoga) */
+@media (max-width: 768px) {
+  body {
+    overflow-x: hidden;
+  }
 
+  /* Navbar links mobile par wrap hon */
+  .a {
+    flex-wrap: wrap;
+    height: auto !important;
+    padding: 10px !important;
+  }
+
+  .b {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  /* Overlap hatane ke liye: har cheez ko ek ke neeche ek stack karein */
+  .c, .e, .picd, .d {
+    position: static !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    left: auto !important;
+    right: auto !important;
+    top: auto !important;
+    float: none !important;
+  }
+
+  /* Sabhi images (Panjab University banner & profile pic) screen ke andar fit hon */
+  img {
+    position: static !important;
+    max-width: 100% !important;
+    width: auto !important;
+    height: auto !important;
+    margin: 10px 0 !important;
+    left: auto !important;
+    top: auto !important;
+  }
+
+  /* Areas of Interest cards: 4 ki jagah 2-2 ki line mein */
+  .g {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 10px !important;
+    width: 100% !important;
+  }
+
+  .f {
+    width: 100% !important;
+    height: auto !important;
+    margin: 0 !important;
+  }
+
+  .f img {
+    width: 100% !important;
+  }
+}
     </style>
 </head>
 <body>

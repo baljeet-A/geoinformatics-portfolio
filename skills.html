@@ -19,6 +19,65 @@
         .card:hover{ transform: scale(1.4); box-shadow: 0 5px 20px rgba(0,0,0,0.08); border-radius: 40px; transition: 0.3s}
         .p img{position: absolute; top: 0px; left:980px; width: 600px; height: auto; z-index: -1; opacity: 0.7;}
         .card ul li{ font-family: 'Times New Roman', Times, serif; font-size: medium;}
+
+        /* Sirf Mobile Screens ke liye (Laptop view bilkul same rahega) */
+@media (max-width: 768px) {
+  body {
+    overflow-x: hidden;
+  }
+
+  /* Navbar links mobile par wrap hon */
+  .a {
+    flex-wrap: wrap;
+    height: auto !important;
+    padding: 10px !important;
+  }
+
+  .b {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  /* Container, cards aur image wrapper ek ke neeche ek stack hon */
+  .container,
+  .card,
+  .p {
+    position: static !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: auto !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    left: auto !important;
+    right: auto !important;
+    top: auto !important;
+    float: none !important;
+  }
+
+  .container {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 16px !important;
+  }
+
+  /* Skills list clean alignment mein rahe */
+  .card ul {
+    padding-left: 20px !important;
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+  }
+
+  /* Neeche wali GIS image screen ke andar fit ho */
+  .p img {
+    position: static !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    height: auto !important;
+    margin: 8px 0 !important;
+    left: auto !important;
+    top: auto !important;
+  }
+}
         </style>
 </head>
 <body>
@@ -59,7 +118,7 @@
 </div>
 <di class="p">
     <img src="images/pngtree-geographic-information-system-png-image_15097011.png">
-</di>
+</div>
 </div>
 </body>
 </html>
