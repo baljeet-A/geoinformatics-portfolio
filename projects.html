@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         body{background-color: ivory;}
+        *{font-family: 'Times New Roman', Times, serif;}
+        .a{ display: flex; align-items: center; justify-content: space-between; background-color: black; position: fixed; top:0; left:0; right: 0; height: 45px; z-index: 10;}
+ .a{ display: flex; align-items: center; justify-content: space-between; background-color: black; position: fixed; top:0; left:0; right: 0; height: 45px; z-index: 10;}
+        h3{ color:darkgray; margin-left:10px;  }
+        .b a{  padding:10px; margin:20px; color:ivory;background-color: gray; text-decoration:none; }
+        .b a:hover{ color:black; background-color: white;}
+        h3:hover{color: lightskyblue;}
+
+        .jk{ position: relative; top:50px;}
+        p{ margin-left: 40px;}
+        h2{margin-left: 40px;}
+
+         h1 {
+            text-align: center;
+            color: #263b53;
+            text-transform: uppercase;
+            font-family: 'Times New Roman', Times, serif;
+        }
+
+        .project-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            max-width: 1200px;
+            min-height: 800px;
+            margin: 50px auto;
+        }
+
+        .project-card {
+            background: white;
+            border-radius: 15px;
+            padding: 10px ;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .project-card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        .project-card img {
+            width: 75%;
+            height: 70%;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-left: 60px;
+        }
+
+        .project-card h2 {
+            color: #263b53;
+        }
+
+        .project-card p {
+            color: #555;
+            line-height: 1.6;
+        }
+
+        @media (max-width: 700px) {
+            .project-container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+       <nav>
+  <div class="a">
+    <h3> BALJEET KUMAR</h3>
+    <div class="b">
+        <a href="index.html" >HOME</a>
+        <a href="about.htm" >ABOUT</a>
+        <a href="skills.html" >SKILLS</a>
+        <a href="projects.html" >PROJECTS</a>
+        <a href="contact.html" >CONTACT</a>
+    </div>
+  </div>
+    </nav>
+
+    
+ <section class="jk">
+
+    <h1>My Projects</h1>
+
+    <div class="project-container">
+
+        <div class="project-card">
+            <img src="images/gnss3.jpg" alt="GIS Project">
+
+            <h2>GNSS Mapping Project</h2>
+
+            <p>
+                    This project focuses on Field survey.<br>
+                     Error removal and Layout using GIS software.<br>
+                    It includes point, line and polygon features.<br>
+                     Project location is Rose garden Panjab University.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <img src="images/final_output.jpg" alt="Remote Sensing Project">
+
+            <h2> Dizitization Project</h2>
+
+            <p>
+                This project focuses on toposheet Dizitization.<br>
+                shapefile generation and Map layout <br>
+                To understand geographical features of an area.
+            </p>
+        </div>
+
+    </div>
+ </section>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>about me</title>
+    <style>
+ body{background-color: ivory;}
+        *{font-family: 'Times New Roman', Times, serif;}
+        .a{ display: flex; align-items: center; justify-content: space-between; background-color: black; position: fixed; top:0; left:0; right: 0; height: 45px; z-index: 10;}
+ .a{ display: flex; align-items: center; justify-content: space-between; background-color: black; position: fixed; top:0; left:0; right: 0; height: 45px; z-index: 10;}
+        h3{ color:darkgray; margin-left:10px;  }
+        .b a{  padding:10px; margin:20px; color:ivory;background-color: gray; text-decoration:none; }
+        .b a:hover{ color:black; background-color: white;}
+        h3:hover{color: lightskyblue;}
+        .container {
+            display: grid;
+            position: relative;
+            top: 100px;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .card {
+            background-color: #ffffff;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: 0.3s;
+            min-height: 300px;
+        }
+
+        .card:hover {
+            transform: scale(1.03);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+        }
+
+        .about-content {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .about-content img {
+            width: 180px;
+            height: 240px;
+            object-fit: cover;
+            border-radius: 12px;
+        }
+
+        h2 {
+            color: #263b53;
+        }
+
+        p, li {
+            color: #555;
+            line-height: 1.7;
+        }
+
+        @media (max-width: 700px) {
+            body {
+                padding: 20px;
+            }
+
+            .container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+    </style>
+
+</head>
+<body>
+     <nav>
+  <div class="a">
+    <h3> BALJEET KUMAR</h3>
+    <div class="b">
+        <a href="index.html" >HOME</a>
+        <a href="about.html" >ABOUT</a>
+        <a href="skills.html" >SKILLS</a>
+        <a href="projects.htnl" >PROJECTS</a>
+        <a href="contact.html" >CONTACT</a>
+    </div>
+  </div>
+    </nav>
+    <section>
+             
+
+<div class="container">
+
+    <!-- First Card -->
+    <div class="card">
+        <div class="about-content">
+            <div>
+                <h2>About Me</h2>
+                <p>
+                    Hello! I am a postgraduate student
+                    pursuing Master's in Geoinformatics
+                    at Panjab University, Chandigarh.
+                </p>
+                <p>
+                    I am interested in GIS, Remote Sensing,
+                    Spatial Analysis and Geospatial AI.
+                </p>
+                <p>I am currently learning software skills,
+                     and in the future, I will learn things like GEE,
+                      PostGIS, spatial analysis, and Web GIS 
+                      they are lined up for the coming time."</p>
+            </div  >
+
+            <img src="images/WhatsApp Image 2026-12-05 at 8.15.39 AM.jpeg" alt="My Photo" >
+        </div>
+    </div>
+
+    <!-- Second Card -->
+    <div class="card">
+        <h2>Education & Interests</h2>
+
+        <h3>Education</h3>
+        <p>Master's in Geoinformatics
+        (Panjab University, Chandigarh)</p>
+        <p>Bachelor's in Geography (Bilaspur)</p>
+ <p> I completed my schooling at JNV kothipura ,Bilaspur</p>
+        <h3>My Interests</h3>
+        <ul>
+            <li>Geographic Information Systems</li>
+            <li>Remote Sensing</li>
+            <li>Geospatial AI</li>
+            <li>Python & Google Earth Engine</li>
+        </ul>
+    </div>
+
+</div>
+    </section>
+</body>
+</html>
